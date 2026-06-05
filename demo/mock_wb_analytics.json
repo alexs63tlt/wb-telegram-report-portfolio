@@ -1,0 +1,21 @@
+{
+  "date": "2026-04-21",
+  "items": [
+    {
+      "vendorArticle": "арт 01",
+      "nmId": 100001,
+      "orderCount": 2
+    },
+    {
+      "vendorArticle": "арт 02",
+      "nmId": 100002,
+      "orderCount": 1
+    },
+    {
+      "vendorArticle": "арт 03",
+      "nmId": 100003,
+      "orderCount": 3
+    }
+  ]
+}
+
